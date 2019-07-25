@@ -1,1 +1,3 @@
-Welcome to the AP_scripts_cortexlab wiki!
+All code written in the Carandini/Harris lab kept in this repository
+
+Instructions for general use code given in wiki pages
