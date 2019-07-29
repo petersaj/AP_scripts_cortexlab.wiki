@@ -6,6 +6,7 @@
 1. Create master alignment reference ('create_master') from average aligned vfs's from multiple animals
   * Example is already included (master_vfs.mat) at (10.6?) um per pixel across 11 mice
   * This also aligns the Allen CCF to the master vfs
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/readme/test.jpg)
 2. Across-day align ('new_days') using vasulature from all days of one animal
   * Days roughly rigid aligned
   * User selects largest stable area to use as alignment reference
@@ -14,6 +15,3 @@
   * Animal vfs aligned to the master vfs
 4. Apply saved alignments to any images (specifying animal and day source)
   * Regular usage after creating and saving alignments
-
-(readme in progress)
-![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/readme/test.jpg)
