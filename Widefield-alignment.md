@@ -4,6 +4,7 @@
 
 0) Set path to save alignments (first line in AP_align_widefield)
 1) Create master alignment reference ('create_master') from average aligned VFSs from multiple animals
+- example is already included (master_vfs.mat) at (10.6?) um per pixel across 11 mice
 2) Across-day align ('new_days') using vasulature from all days of one animal
 3) Across-animal align ('new_animal) using the aligned average VFS from new animal
 4) Apply saved alignments to any images (specifying animal and day source)
