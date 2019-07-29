@@ -4,7 +4,8 @@
 
 0. Set path to save alignments (first line in AP_align_widefield)
 1. Create master alignment reference ('create_master') from average aligned vfs's from multiple animals
-> example is already included (master_vfs.mat) at (10.6?) um per pixel across 11 mice
+> Example is already included (master_vfs.mat) at (10.6?) um per pixel across 11 mice
+> This also aligns the Allen CCF to the master vfs
 2. Across-day align ('new_days') using vasulature from all days of one animal
 > Days roughly rigid aligned
 > User selects largest stable area to use as alignment reference
