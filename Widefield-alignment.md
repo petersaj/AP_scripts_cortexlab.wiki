@@ -8,10 +8,9 @@
   * This also aligns the Allen CCF to the master vfs
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/readme/test.jpg)
 2. Across-day align ('new_days') using vasulature from all days of one animal
-  * Days roughly rigid aligned
-  * User selects largest stable area to use as alignment reference
-  * User-defined area affine aligned
+  * Days first-pass rigid aligned using whole images
+  * First-pass rigid aligned again using user-selected stable area
 3. Across-animal align ('new_animal) using the aligned average vfs from new animal
-  * Animal vfs aligned to the master vfs
+  * Animal vfs affine aligned to the master vfs
 4. Apply saved alignments to any images (specifying animal and day source)
   * Regular usage after creating and saving alignments
