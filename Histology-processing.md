@@ -9,4 +9,4 @@ All functions are listed in the 'demo_histology_pipeline.m' file
 
 *AP_preprocess_histology*
 
-![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/AP_preprocess_histology_1.png)
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_preprocess_histology_1.png)
