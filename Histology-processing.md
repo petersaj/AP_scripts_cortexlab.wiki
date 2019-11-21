@@ -69,5 +69,28 @@ If the auto-alignment didn't work on some slices, they can be manually fixed wit
 From auto-alignment:
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_manual_align_histology_ccf_1.png)
 
-After placing control points: 
+After manual control-point alignment: 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_manual_align_histology_ccf_2.png)
+
+## Aligned histology usage
+
+After the above steps, each histology slice is associated with a CCF slice, a transform between slices, and the location in CCF space for each slice. Some current uses for this: 
+
+### AP_view_aligned_histology
+```matlab
+AP_view_aligned_histology(st,slice_path);
+```
+Display the histology slices with overlaid boundaries, hover over region to display name 
+
+### AP_view_aligned_histology_volume
+```matlab
+AP_view_aligned_histology_volume(tv,av,st,slice_path,1);
+```
+Threshold and display histology channel in 3D CCF space
+
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_view_aligned_histology_volume.png)
+
+
+
+
+
