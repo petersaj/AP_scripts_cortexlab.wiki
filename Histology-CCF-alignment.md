@@ -90,7 +90,16 @@ Threshold and display histology channel in 3D CCF space
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_view_aligned_histology_volume.png)
 
+### AP_get_probe_histology
+```matlab
+AP_get_probe_histology(tv,av,st,slice_path);
+```
+Get trajectory of dyed probe in CCF coordinates and areas.
 
+Enter the number of probes, draw lines on slices with visible tract marks corresponding to the probe (select the relevant probe by number, e.g. '1' to draw a line for probe 1), 'Escape' to save and quit
 
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_get_probe_histology_1.png)
 
+This will draw a line of best fit through the points and extract all brain areas along that trajectory. NOTE: it is unusual that the exact end of the probe can be visualized and accurately established from histology alone, so this step saves the entire trajectory and the next step aligns it to electrophysiology.
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_get_probe_histology_1.png)
 
