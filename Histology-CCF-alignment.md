@@ -101,5 +101,16 @@ Enter the number of probes, draw lines on slices with visible tract marks corres
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_get_probe_histology_1.png)
 
 This will draw a line of best fit through the points and extract all brain areas along that trajectory. NOTE: it is unusual that the exact end of the probe can be visualized and accurately established from histology alone, so this step saves the entire trajectory and the next step aligns it to electrophysiology.
-![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_get_probe_histology_1.png)
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_get_probe_histology_2.png)
 
+### AP_align_probe_histology
+```matlab
+AP_align_probe_histology(st,slice_path,spike_times,spike_templates,template_depths);
+```
+This is a first-pass attempt at this function.
+
+Match the trajectory of the probe through the CCF with electrophysiological signatures. This currently relies on kilosort-convention of variables: 'spike_times' n spikes x 1 vector of all spike times, 'spike_templates' n spikes x 1 vector of the templates corresponding to each spike time, and 'template_depths' n templates x 1 vector of the depth of each template.
+
+Currently
+
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_align_probe_histology.png.png)
