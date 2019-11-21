@@ -13,6 +13,7 @@ AP_process_histology(im_path); % If size information in the OME-TIFF metadata, r
 AP_process_histology(im_path,resize_factor); % For user-specified resizing
 ```
 1) Downsample and white-balance slides
+Colors will be automatically white-balanced, user indicates color of each channel
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_1.png)
 
