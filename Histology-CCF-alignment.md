@@ -113,4 +113,4 @@ Match the trajectory of the probe through the CCF with electrophysiological sign
 
 Currently
 
-![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_align_probe_histology.png.png)
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_align_probe_histology.png)
