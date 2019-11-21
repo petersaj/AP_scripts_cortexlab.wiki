@@ -1,4 +1,4 @@
-# Aligning histology to CCF
+This pipeline aligns histology images to the Allen CCF.
 
 Dependency repository: https://github.com/cortex-lab/allenCCF
 (and Allen CCF atlas)
@@ -34,4 +34,23 @@ AP_rotate_histology(slice_path);
 
 Draw reference line (midline) to center and rotate slices.
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_rotate_histology.png)
+
+## Histology CCF alignment
+
+### AP_rotate_histology
+```matlab
+AP_grab_histology_ccf(tv,av,st,slice_path);
+```
+
+This function is to match histology slices to their corresponding CCF slices. The left plot is the histology slices (scrollable by 1/2), the right plot is the 3D CCF atlas which is rotatable with the arrow keys and scrollable in/out of the plane with the mouse wheel. Typical use would be: 
+
+- Match the rotation of the histology slices with the rotation of the CCF using the arrow keys. This is usually easiest using a slice with landmarks sensitive to asymmetries, e.g. the hippocampus or anterior commisure.
+- Once the angle is set, the CCF slice location can be set with the scroll wheel. For each histology slice, scroll to the matching CCF slice and hit 'Enter' to set that slices' location.
+- Once all histology slices are set, hit 'Escape' to save and quit
+
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_grab_histology_ccf.png)
+
+
+
+
 
