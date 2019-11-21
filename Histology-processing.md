@@ -37,7 +37,7 @@ Draw reference line (midline) to center and rotate slices.
 
 ## Histology CCF alignment
 
-### AP_rotate_histology
+### AP_grab_histology_ccf
 ```matlab
 AP_grab_histology_ccf(tv,av,st,slice_path);
 ```
@@ -50,7 +50,22 @@ This function is to match histology slices to their corresponding CCF slices. Th
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_grab_histology_ccf.png)
 
+### AP_auto_align_histology_ccf
+```matlab
+AP_auto_align_histology_ccf(tv,av,st,slice_path);
+```
 
+This function auto-aligns each corresponding histology and CCF slice by slice outline only
 
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_auto_align_histology_ccf.png)
+
+### AP_manual_align_histology_ccf
+```matlab
+AP_manual_align_histology_ccf(tv,av,st,slice_path);
+```
+
+If the auto-alignment didn't work on some slices, they can be manually fixed with this function. Placing > 3 corresponding points on the histology and CCF slices creates a new alignment using those control points, and 'Escape' saves and quits.
+
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_manual_align_histology_ccf.png)
 
 
