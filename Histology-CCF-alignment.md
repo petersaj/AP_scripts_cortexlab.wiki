@@ -111,6 +111,11 @@ This is a first-pass attempt at this function.
 
 Match the trajectory of the probe through the CCF with electrophysiological signatures. This currently relies on kilosort-convention of variables: 'spike_times' n spikes x 1 vector of all spike times, 'spike_templates' n spikes x 1 vector of the templates corresponding to each spike time, and 'template_depths' n templates x 1 vector of the depth of each template.
 
-Currently
+This will plot the template depth vs spike rate (left), the multiunit correlation (center), and the CCF areas from the trajectory (right). Press (shift) up/down to scroll the CCF areas and match to electrophysiology landmarks. 'Escape' will save and quit. 
+
+The final useful output of this is a file/structure 'probe_ccf' which contains: 
+- probe_ccf.trajectory_coords: the 3D CCF coordinates of the probe trajectory
+- probe_ccf.trajectory_areas: the annotated CCF areas for each point
+- probe_ccf.probe_depths: the relative depth of the probe to that point (e.g. 0 is the top of the probe and ~3840 is the end)
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_align_probe_histology.png)
