@@ -9,7 +9,8 @@ All functions are listed in the 'demo_histology_pipeline.m' file.
 
 ### AP_process_histology
 ```matlab
-a = 3;
+AP_process_histology(im_path); % If size information in the OME-TIFF metadata, resize to CCF scale
+AP_process_histology(im_path,resize_factor); % For user-specified resizing
 ```
 1) Downsample and white-balance slides
 
