@@ -9,6 +9,8 @@ All functions are listed in the 'demo_histology_pipeline.m' file
 
 *AP_process_histology*
 1) Downsample and white-balance slides
-2) Extract slice images from slides
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_1.png)
+
+2) Extract slice images from slides
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_2.png)
