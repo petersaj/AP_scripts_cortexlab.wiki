@@ -26,3 +26,12 @@ Select slices to extract and save:
 - left-clicking on an existing selected region will unselect it
 - spacebar moves to the next slide. 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_2.png)
+
+### AP_rotate_histology
+```matlab
+AP_rotate_histology(slice_path);
+```
+
+Draw reference line (midline) to center and rotate slices.
+![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_rotate_histology.png)
+
