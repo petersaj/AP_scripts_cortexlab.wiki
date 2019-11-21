@@ -7,7 +7,7 @@ All functions are listed in the 'demo_histology_pipeline.m' file
 
 ## Histology preprocessing
 
-# AP_process_histology
+### AP_process_histology
 1) Downsample and white-balance slides
 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_1.png)
