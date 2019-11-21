@@ -19,4 +19,10 @@ Colors will be automatically white-balanced, user indicates color of each channe
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_1.png)
 
 2) Extract slice images from slides
+
+Select slices to extract and save: 
+- slices will be automatically detected, left-clicking will select that slice
+- right-clicking will draw a manual region to extract
+- left-clicking on an existing selected region will unselect it
+- spacebar moves to the next slide. 
 ![test image](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/histology/AP_process_histology_2.png)
