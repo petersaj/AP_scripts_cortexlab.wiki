@@ -1,5 +1,7 @@
 ## AP_cellraster
 
+Download this code here: https://github.com/petersaj/AP_scripts_cortexlab/blob/master/plotting_and_utilities/AP_cellraster.m
+
 This is a raster viewer for Neuropixels data. It assumes certain variable names for Neuropixels data in the workspace, and takes alignment times and groups as inputs. 
 
 **Usage**
