@@ -22,4 +22,8 @@ Command:
 
 **GUI**
 
+The GUI displays each unit by depth (dots on left), the waveforms, the PSTH, the raster, plot, and the template amplitude over time (to see if the cell was affected by drift or was active only at certain times in the recording).
+
+Controls and examples: 
+* up/down arrow keys, or click on dot on the left-hand plot to view a unit
 ![single cell](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/singlecell_example.png)
