@@ -25,5 +25,15 @@ Command:
 The GUI displays each unit by depth (dots on left), the waveforms, the PSTH, the raster, plot, and the template amplitude over time (to see if the cell was affected by drift or was active only at certain times in the recording).
 
 Controls and examples: 
-* up/down arrow keys, or click on dot on the left-hand plot to view a unit
+* up/down arrow keys, or click on dot on the left-hand plot: pick unit to view
 ![single cell](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/singlecell_example.png)
+
+* pgup/pgdown or spacebar: switch between ungrouped (raster by time) or grouped (raster by time x condition) (e.g. shows unit grouped by stimulus type, this unit only responds to the red condition)
+![single cell sorted](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/singlecell_sorted_example.png)
+
+* left/right arrow keys: switch between alignments (e.g. changes alignment of this unit from stimulus to reward and sorts by rewarded/unrewarded, in addition to increasing activity aligned to stimulus this unit also decreases activity after reward)
+![single cell realigned](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/singlecell_realigned_example.png)
+
+* m: choose boundaries on probe, sum all spikes, display multiunit (e.g. the cells on this segment of the probe are aligned well to movement onset). This is also compatible with grouping using pgup/pgdown/spacebar (e.g. this multiunit segment responds more to the blue direction than the red direction)
+![multiunit](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/multiunit_example.png)
+![multiunit sorted](https://github.com/petersaj/AP_scripts_cortexlab/blob/master/wiki/cellraster/multiunit_sorted_example.png)
