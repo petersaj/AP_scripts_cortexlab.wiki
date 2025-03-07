@@ -17,10 +17,9 @@ Assumes these variables exist in the workspace:
 Takes these input variables: 
 * align_times: alignment times for rasters (e.g. stimulus onsets), can be cell array of multiple types of alignment (e.g. {stimulus onsets, movement onsets})
 * align_groups: groups for each alignment (e.g. stimulus type), can be cell array of group for each alignment (e.g. {stimulus type, movement direction})
-* unit_sort: the order of units to go through when using up/down keys (default = depth)
 
 Command:
-`AP_cellraster(align_times,align_groups,unit_sort)`
+`AP_cellraster(align_times,align_groups)`
 
 **GUI**
 
